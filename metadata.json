@@ -1,0 +1,7 @@
+{
+  "name": "VIDAI — Modern Cycle Intelligence",
+  "description": "A high-end menstrual wellness platform featuring AI-driven insights, advanced health tracking, and curated educational resources.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
